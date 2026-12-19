@@ -41,7 +41,7 @@
 ## Insights
 
 - The high late rate problem grew through the year. The Parcel shipments was under the target rate from January to May while Freight shipments was above target     every month. This mirrors the rising of late deliveries as the year goes through its end where biggest holidays are happening as Q4 holds the highest number of late shipments.
-- It's a hub-wide problem and not just one cause. All 8 carrier groups and all 16 destination cities are above 20% late rate. Even the shortest route, Austin, missed the target. This is because of operational problems such line haul delays, hub congestion, weather delay, and driver shortage as the main reason of late deliveries.
+- It's a hub-wide problem and not just one cause. All 8 carrier groups and all 16 destination cities are above 20% late rate. Even the shortest route, Austin, missed the target. This is because of operational problems such line haul delays, hub congestion, weather delay, and driver shortage are the top reasons of late deliveries.
 - Freight carriers such as XPO, Schneider, and J.B. Hunt are the three worst carriers and the unknown-carrier shipments showed a data capture gap.
 - Long-haul routes are the worst with Seattle, San Jose, San Diego, Phoenix, and Los Angeles leading along with Philadelphia.
 - The gap is 1.14K shipments. To reach 20%, the hub has to prevent about 32% of its current late deliveries.
