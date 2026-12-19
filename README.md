@@ -1,6 +1,6 @@
 # Memphis Hub Late Delivery Analysis
 
-<img width="1013" height="865" alt="image" src="https://github.com/user-attachments/assets/ba1241dd-8995-4d03-847f-2ba953f9a40a" />
+<img width="1015" height="860" alt="image" src="https://github.com/user-attachments/assets/bfd7c5a3-5e19-44a2-8b3f-33c59a8fc999" />
 
 # Project Summary
 ### This project analyzes delivery performance at a U.S. distribution hub in Memphis, using about 12,800 land shipments sent to 16 cities in 2025 through seven carriers, in parcel and freight service. The goal is to find out why late deliveries rose through the year and to turn the findings into actions that help the hub manager bring the late rate back under 20%. 
@@ -26,7 +26,7 @@
 
 #### Freight shipments was above the 20% target in every month and rose from 23% in January to 50% in December while Parcel shipments started under target and broke 20% in June then climbed to 42% in December. Both types rose gradually from September to December so the late rate is driven by the fourth quarter and the busy season with Freight the larger problem.
 
-<img width="896" height="468" alt="image" src="https://github.com/user-attachments/assets/14d728cc-caa0-4bfc-a8a9-8f5ef26669be" />
+<img width="892" height="467" alt="image" src="https://github.com/user-attachments/assets/e7320c00-a60a-457d-83d0-9e5ae5435a9a" />
 
 #### Seattle (38%), San Jose (37%), and San Diego (35%) have the highest late rates and the rest 16 destinations are above the 20% target with Austin being the lowest best at 22%. The worst six are all long routes including Philadelphia while the shorter routes to Austin, Chicago, Houston, and Dallas sit at 22-26%. Late deliveries are therefore spread across the whole network but get worse as distance increases.
 
