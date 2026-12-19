@@ -16,7 +16,7 @@
 ### MySQL Workbench
 #### Data cleaning and analysis. Removed duplicates, standardized data format, handled missing values, data validation for data accuracy, and added columns intended for deeper analysis of the data.
 ### Microsoft Power BI 
-#### Data visualization and storytelling. Ensured the inclusion of key performance indexes, utilized data visualization to enhance understanding, reviewed the coherence of the graphs to create a clear and smoothly flowing data narrative, and added slicers for further understanding through filtering.
+#### Data visualization and storytelling. Ensured the inclusion of key performance indicators, utilized data visualization to enhance understanding, reviewed the coherence of the graphs to create a clear and smoothly flowing data narrative, and added slicers for further understanding through filtering.
 
 ## Key Analysis and Visualization
 
