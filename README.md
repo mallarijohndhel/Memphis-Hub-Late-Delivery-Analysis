@@ -28,7 +28,7 @@
 
 #### The map shows Late Deliveries gets worse the farther the route is. The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles.
 
-<img width="480" height="448" alt="image" src="https://github.com/user-attachments/assets/6d00fb48-791e-4baf-9d1d-acef3ec8b6a3" /> <img width="487" height="450" alt="image" src="https://github.com/user-attachments/assets/7cf220e4-4808-4b12-b6a3-6b2d7de16dcb" />
+<img width="478" height="452" alt="image" src="https://github.com/user-attachments/assets/21ebf0b1-f4bd-4cf4-a60a-20e1672af91a" /> <img width="491" height="451" alt="image" src="https://github.com/user-attachments/assets/3b76326e-3f89-42c9-862f-e27f4cb42dce" />
 
 #### Both shipment types sits above the 20% target late rate but Freight runs later than Parcel with 35% late rate. Given the 10-point difference, Freight is the larger problem which is also true on carriers. Every carrier is above 20% but the three leading the late rates are Freight carriers with XPO (38%) and Schneider (36%) which are numbers nearly twice the target late rate then followed by J.B. Hunt (31%).
 
