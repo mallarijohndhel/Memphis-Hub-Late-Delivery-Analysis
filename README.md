@@ -26,7 +26,7 @@
 
 <img width="750" height="435" alt="image" src="https://github.com/user-attachments/assets/de9bf256-f7b0-49f7-8c37-305900aaa7be" />
 
-#### The chart shows Late Deliveries gets worse the farther the route is. The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles.
+#### The map shows Late Deliveries gets worse the farther the route is. The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles.
 
 <img width="480" height="448" alt="image" src="https://github.com/user-attachments/assets/6d00fb48-791e-4baf-9d1d-acef3ec8b6a3" /> <img width="487" height="450" alt="image" src="https://github.com/user-attachments/assets/7cf220e4-4808-4b12-b6a3-6b2d7de16dcb" />
 
