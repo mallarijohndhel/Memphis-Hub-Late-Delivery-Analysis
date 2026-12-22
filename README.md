@@ -1,6 +1,6 @@
 # Memphis Hub Late Delivery Analysis
 
-<img width="1015" height="860" alt="image" src="https://github.com/user-attachments/assets/bfd7c5a3-5e19-44a2-8b3f-33c59a8fc999" />
+<img width="1013" height="862" alt="image" src="https://github.com/user-attachments/assets/5ece2094-332c-4cf4-8c2c-c6aadf1c411f" />
 
 # Project Summary
 ### This project analyzes delivery performance at a U.S. distribution hub in Memphis, using about 12,800 land shipments sent to 16 cities in 2025 through seven carriers, in parcel and freight service. The goal is to find out why late deliveries rose through the year and to turn the findings into actions that help the hub manager bring the late rate back under 20%. 
@@ -20,21 +20,19 @@
 
 ## Key Analysis and Visualization
 
-<img width="896" height="430" alt="image" src="https://github.com/user-attachments/assets/d4553946-1e98-48d8-8dc8-22208f0e64e2" />
-
-<img width="897" height="431" alt="image" src="https://github.com/user-attachments/assets/cd38add5-579e-4ffe-9e9a-122d0cba2985" />
+<img width="727" height="433" alt="image" src="https://github.com/user-attachments/assets/f90b8a4c-529f-486c-bde8-d12878d95ecb" />
 
 #### Freight shipments was above the 20% target in every month and rose from 23% in January to 50% in December while Parcel shipments started under target and broke 20% in June then climbed to 42% in December. Both types rose gradually from September to December so the late rate is driven by the fourth quarter and the busy season with Freight the larger problem.
 
-<img width="892" height="467" alt="image" src="https://github.com/user-attachments/assets/e7320c00-a60a-457d-83d0-9e5ae5435a9a" />
+<img width="750" height="435" alt="image" src="https://github.com/user-attachments/assets/de9bf256-f7b0-49f7-8c37-305900aaa7be" />
 
 #### Seattle (38%), San Jose (37%), and San Diego (35%) have the highest late rates and the rest 16 destinations are above the 20% target with Austin being the lowest best at 22%. The worst six are all long routes including Philadelphia while the shorter routes to Austin, Chicago, Houston, and Dallas sit at 22-26%. Late deliveries are therefore spread across the whole network but get worse as distance increases.
 
-<img width="896" height="467" alt="image" src="https://github.com/user-attachments/assets/a19c8737-78f3-46c7-9a0e-149e7a589d39" />
+<img width="480" height="448" alt="image" src="https://github.com/user-attachments/assets/6d00fb48-791e-4baf-9d1d-acef3ec8b6a3" /> <img width="487" height="450" alt="image" src="https://github.com/user-attachments/assets/7cf220e4-4808-4b12-b6a3-6b2d7de16dcb" />
 
 #### Every carrier is above the 20% target including the best one, FedEx at 22%. The three freight carriers, XPO (38%), Schneider (36%), and J.B. Hunt (31%) have the highest late rates with XPO and Schneider running nearly twice the target.
 
-<img width="897" height="468" alt="image" src="https://github.com/user-attachments/assets/fec48ddd-4a11-427e-80b6-704fb4391636" />
+<img width="817" height="452" alt="image" src="https://github.com/user-attachments/assets/17df1300-486f-4640-aaf4-54aadaa75ce2" />
 
 #### Linehaul delay (907), hub congestion (730), and weather (726), combined all together, caused about two-thirds of the 3,574 late shipments, and adding driver shortage (539) brings the four to 81%. Most of these causes are operational and weather is the only one outside the control.
 
