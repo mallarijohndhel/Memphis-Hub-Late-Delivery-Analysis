@@ -18,31 +18,23 @@
 ### Microsoft Power BI 
 #### Data visualization and storytelling. Ensured the inclusion of key performance indicators, utilized data visualization to enhance understanding, reviewed the coherence of the graphs to create a clear and smoothly flowing data narrative, and added slicers for further understanding through filtering.
 
-## Key Analysis and Visualization
+## Key Insights and Visualization
 
 <img width="727" height="433" alt="image" src="https://github.com/user-attachments/assets/f90b8a4c-529f-486c-bde8-d12878d95ecb" />
 
-#### Freight shipments was above the 20% target in every month and rose from 23% in January to 50% in December while Parcel shipments started under target and broke 20% in June then climbed to 42% in December. Both types rose gradually from September to December so the late rate is driven by the fourth quarter and the busy season with Freight the larger problem.
+#### The late delivery rate remained under or at 20% from January to March then broke the baseline by April. It rose steeply in the fourth quarter, from 29% in September to 46% in December due to concentrated holidays such as Halloween, Thanksgiving day, Christmas Season, and New Year's Eve.
 
 <img width="750" height="435" alt="image" src="https://github.com/user-attachments/assets/de9bf256-f7b0-49f7-8c37-305900aaa7be" />
 
-#### Seattle (38%), San Jose (37%), and San Diego (35%) have the highest late rates and the rest 16 destinations are above the 20% target with Austin being the lowest best at 22%. The worst six are all long routes including Philadelphia while the shorter routes to Austin, Chicago, Houston, and Dallas sit at 22-26%. Late deliveries are therefore spread across the whole network but get worse as distance increases.
+#### The chart shows Late Deliveries gets worse the farther the route is. The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles.
 
 <img width="480" height="448" alt="image" src="https://github.com/user-attachments/assets/6d00fb48-791e-4baf-9d1d-acef3ec8b6a3" /> <img width="487" height="450" alt="image" src="https://github.com/user-attachments/assets/7cf220e4-4808-4b12-b6a3-6b2d7de16dcb" />
 
-#### Every carrier is above the 20% target including the best one, FedEx at 22%. The three freight carriers, XPO (38%), Schneider (36%), and J.B. Hunt (31%) have the highest late rates with XPO and Schneider running nearly twice the target.
+#### Both shipment types sits above the 20% target late rate but Freight runs later than Parcel with 35% late rate. Given the 10-point difference, Freight is the larger problem which is also true on carriers. Every carrier is above 20% but the three leading the late rates are Freight carriers with XPO (38%) and Schneider (36%) which are numbers nearly twice the target late rate then followed by J.B. Hunt (31%).
 
 <img width="817" height="452" alt="image" src="https://github.com/user-attachments/assets/17df1300-486f-4640-aaf4-54aadaa75ce2" />
 
-#### Linehaul delay (907), hub congestion (730), and weather (726), combined all together, caused about two-thirds of the 3,574 late shipments, and adding driver shortage (539) brings the four to 81%. Most of these causes are operational and weather is the only one outside the control.
-
-## Insights
-
-- The high late rate problem grew through the year. The Parcel shipments was under the target rate from January to May while Freight shipments was above target     every month. This mirrors the rising of late deliveries as the year goes through its end where biggest holidays are happening as Q4 holds the highest number of late shipments.
-- It's a hub-wide problem and not just one cause. All 8 carrier groups and all 16 destination cities are above 20% late rate. Even the shortest route, Austin, missed the target. This is because of operational problems such line haul delays, hub congestion, weather delay, and driver shortage are the top reasons of late deliveries.
-- Freight carriers such as XPO, Schneider, and J.B. Hunt are the three worst carriers and the unknown-carrier shipments showed a data capture gap.
-- Long-haul routes are the worst with Seattle, San Jose, San Diego, Phoenix, and Los Angeles leading along with Philadelphia.
-- The gap is 1.14K shipments. To reach 20%, the hub has to prevent about 32% of its current late deliveries.
+#### Every carrier of both shipment type missed the 20% target late rate. It was primarily driven by Linehaul delays (25%), hub congestion (20%), weather delay (20%) and driver shortage (15%) which account for about 80% of late deliveries. Three of the four are network-wide operational issues, with weather being the only factor outside the hub's control.
 
 ## Recommendations
 
