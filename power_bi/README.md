@@ -10,8 +10,8 @@ This folder contains the interactive Power BI report and documented DAX measures
 | `dax_measures.dax` | Standalone reference of all DAX measures and conditional formatting logic so reviewers can inspect formulas without opening Power BI. |
 
 ## Data Model Overview
-* **Primary Fact Table:** `[clean_shipments]` (imported from MySQL after cleaning and validation)
-* **Dimension / Helper Tables:** `[Calendar Table and Destination Table]`
+* **Primary Fact Table:** `clean_shipments` (imported from MySQL after cleaning and validation)
+* **Dimension / Helper Tables:** `Calendar Table and Destination Table`
 * **Core Granularity:** One row per valid shipment record
 
 ## Key DAX Measures
