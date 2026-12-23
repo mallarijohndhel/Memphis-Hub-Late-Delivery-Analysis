@@ -11,7 +11,7 @@
 # Dataset Overview
 ### A synthetic dataset generated using Claude AI for this project, with about 13,000 raw records covering 2025 and designed to be messy with inconsistent names, mixed date and unit formats, negative and missing values, outliers, and duplicates.
 
-# Metric Definition
+# Key Metric Definition
 
 ### Late delivery rate is defined as the percentage of delivered shipment that arrived later than their expected delivery date.
 
