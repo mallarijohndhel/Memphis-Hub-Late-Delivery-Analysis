@@ -55,15 +55,19 @@ This folder contains the MySQL scripts used to audit, clean, and aggregate the r
 <img width="717" height="370" alt="image" src="https://github.com/user-attachments/assets/0ed45210-e929-4384-9f24-0431d13e1c83" />
 <img width="723" height="362" alt="image" src="https://github.com/user-attachments/assets/1d8530ed-a625-4243-83f4-10beb0015eb2" />
 
-### 5. Anomalies & Outliers
-* Checked numeric columns (e.g., transit days, distances, or weights) for negative values and extreme outliers using `[IQR bounds / Z-score / domain thresholds]`.
-* Documented any excluded or flagged records in the SQL comments rather than overwriting raw source data.
+### 5. Flagging Outliers
+* Checked numeric columns such as `[distance_miles]` , `[freight_cost]` , and `[weight_lbs`  for negative values and extreme outliers using IQR Method.
+* Created separate column to flagged outliers rather than overwriting raw source data.
+
+#### Here's a snippet of flagging outliers:
+
+<img width="946" height="357" alt="image" src="https://github.com/user-attachments/assets/b9c5c6f9-a30e-4307-8166-d7e45bfa0ee3" />
 
 ### 6. Duplicates & Validation
 * Verified uniqueness on `[shipment_id]` and checked for duplicate rows.
 * Created a clean output view/table (`[clean_shipments]`) so Power BI connects directly to validated records.
 
-## Key Metrics Produced
-* **Delivered Valid:** Count of completed, valid deliveries (excluding cancelled or corrupted records).
-* **Late Count:** Count of delivered shipments that missed their scheduled delivery window.
-* **Late Rate:** `Late Count / Delivered Valid`, benchmarked against the **20% target**.
+#### Here's a snippet of duplicated shipments:
+
+<img width="880" height="368" alt="image" src="https://github.com/user-attachments/assets/0f9b5349-933e-4c59-8ed0-a1b6b4ca9975" />
+
