@@ -1,0 +1,10 @@
+
+Late Rate = DIVIDE([Late Count], [Delivered Valid])
+
+
+
+
+
+
+
+
