@@ -11,41 +11,44 @@
 # Dataset Overview
 ### A synthetic dataset generated using Claude AI for this project, with about 13,000 raw records covering 2025 and designed to be messy with inconsistent names, mixed date and unit formats, negative and missing values, outliers, and duplicates.
 
-# Methodology 
-## Tools:
-### MySQL Workbench
-#### Data cleaning and analysis. Removed duplicates, standardized data format, handled missing values, data validation for data accuracy, and added columns intended for deeper analysis of the data.
-### Microsoft Power BI 
-#### Data visualization and storytelling. Ensured the inclusion of key performance indicators, utilized data visualization to enhance understanding, reviewed the coherence of the graphs to create a clear and smoothly flowing data narrative, and added slicers for further understanding through filtering.
+# Metric Definition
 
-## Key Insights and Visualization
+### Late delivery rate is defined as the percentage of delivered shipment that arrived later than their expected delivery date.
+
+# Analysis and Visualization
 
 <img width="727" height="433" alt="image" src="https://github.com/user-attachments/assets/f90b8a4c-529f-486c-bde8-d12878d95ecb" />
 
-#### The late delivery rate remained under or at 20% from January to March then broke the baseline by April. It rose steeply in the fourth quarter, from 29% in September to 46% in December due to concentrated holidays such as Halloween, Thanksgiving day, Christmas Season, and New Year's Eve.
+### The late delivery rate remained under or at 20% from January to March then broke the baseline by April. It rose steeply in the fourth quarter, from 29% in September to 46% in December due to concentrated holidays such as Halloween, Thanksgiving day, Christmas Season, and New Year's Eve. Peak volume of shipments overwhelmed the hub and departures causing the delays. 
 
 <img width="750" height="435" alt="image" src="https://github.com/user-attachments/assets/de9bf256-f7b0-49f7-8c37-305900aaa7be" />
 
-#### The map shows Late Deliveries gets worse the farther the route is. The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles.
+### The largest and darkest bubbles are on the West Coast and in the Southwest (Seattle, San Jose, San Diego, Los Angeles, and Phoenix) of United States where late rates run about 32-38% while shorter routes such as Chicago, Dallas, Houston, and Austin have lighter and small bubbles. The longer routes caused about 44% of the late deliveries which only implies that late rate gets worse the farther the route is.
 
 <img width="982" height="453" alt="image" src="https://github.com/user-attachments/assets/c85ba57d-c63a-4c95-b653-4d3c1b4d9c23" />
 
-#### Both shipment types sits above the 20% target late rate but Freight runs later than Parcel with 35% late rate. Given the 10-point difference, Freight is the larger problem which is also true on carriers. Every carrier is above 20% but the three leading the late rates are Freight carriers with XPO (38%) and Schneider (36%) which are numbers nearly twice the target late rate then followed by J.B. Hunt (31%).
+### Both shipment types sits above the 20% target late rate but Freight runs later than Parcel with 35% late rate. Given the 10-point difference, Freight shipment is the larger problem which is also true on its carriers. Every carrier is above 20% but the three leading the late rates are Freight carriers with XPO (38%) and Schneider (36%) numbering nearly twice the target late rate then followed by J.B. Hunt (31%).
 
 <img width="817" height="452" alt="image" src="https://github.com/user-attachments/assets/17df1300-486f-4640-aaf4-54aadaa75ce2" />
 
-#### Every carrier of both shipment type missed the 20% target late rate. It was primarily driven by Linehaul delays (25%), hub congestion (20%), weather delay (20%) and driver shortage (15%) which account for about 80% of late deliveries. Three of the four are network-wide operational issues, with weather being the only factor outside the hub's control.
+### Linehaul delays (25%), hub congestion (20%), weather delay (20%) and driver shortage (15%) are the primary drivers that account for about 80% of late deliveries. Three of the four are network-wide operational issues, with weather being the only factor outside the hub's control. This only means that the hub's own operations such as volume handling, scheduling, and capacity planning are part of the cause, not only the carriers and destinations.
 
-## Recommendations
+# Overall Insight
 
-- Put the freight carriers on performance plans. Set a late-rate limit for XPO, Schneider, and J.B. Hunt then review it monthly and shift lanes to better carriers if they miss it.
-- Build a peak-season plan. Pre-book carrier capacity before September, add dock staffing and extended hours in Q4.
-- To fix the line haul lanes, Add earlier cutoffs, consolidated linehaul, or backup carriers for the West Coast, Phoenix, and Philadelphia.
-- Since weather is out of hub's control, use a seasonal contingency route, and warn customers early on affected lanes.
-- Require a carrier on every shipment at entry to fix carrier tracking.
+### **The high late delivery rate of 29% is a hub-wide problem, not just one bad actor.** Late deliveries are not limited to a few carriers or cities because every factor missed the 20% target, so the hub needs broad process improvements, with the worst performers such as long West Coast routes and freight carriers addressed first.
 
-## Data Source
+# Recommendations
 
-#### The dataset used in this project is **synthetic**. It does not come from a real company or a real Memphis hub.
+- The Carrier Relations Manager should put the worst carriers in improvements plans with a target late rate and monthly scorecards. If a carrier missed the target, grant a penalty and move the volume instead to the best performers. Also, add backup carriers for the long lanes.
+- The Linehaul Planner should move the cutoffs earlier on the West Coast, Phoenix, and Philadelphia. Consolidate loads into scheduled departures. Also, prepare alternative routes for unexpected weather issues.
+- The Dock and Sort Supervisor should stagger dock appointments, add sort shift schedules on peak days, and conduct accuracy check before loading.
+- The Operations Planner should build a peak-season plan for the Q4 of every year. Forecast volume from August, create a schedule labor and overtime, and pre-book carrier capacity as early.
+- The Maintenance Coordinator should require freight carriers to show preventive maintenance, and do trailer and tire inspection at the gate.
+- The Customer Service Lead must send delay notices for weather and peak season, and verify parcel delivery addresses and contact details at booking.
 
-#### Memphis Hub Shipments 2025 dataset. Anthropic. (2026). Claude (Dec 2026 version). https://claude.ai
+  
+# Data Source
+
+### The dataset used in this project is **synthetic**. It does not come from a real company or a real Memphis hub.
+
+### Memphis Hub Shipments 2025 dataset. Anthropic. (2026). Claude (Dec 2026 version). https://claude.ai
