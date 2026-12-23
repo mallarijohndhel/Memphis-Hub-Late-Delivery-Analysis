@@ -13,6 +13,9 @@
 
 # Tools Used
 
+* **MySQL Workbench** - Data Cleaning, validation, and analysis. Removed duplicated rows, standardize text and numeric columns, flag outliers, run metrics and analysis queires, and added new columns for better analysis.
+
+* **Microsoft Power BI** - Data Visualization and storytelling. Ensured relevance of KPIs and correlation of charts for better flow of insights, created DAX measures for key metrics, utilized color grading and scale for better visualization of data magnitude, and added slicers for deeper analysis.
 
 
 # Key Metric Definition
@@ -44,10 +47,15 @@
 # Recommendations
 
 - The Carrier Relations Manager should put the worst carriers in improvements plans with a target late rate and monthly scorecards. If a carrier missed the target, grant a penalty and move the volume instead to the best performers. Also, add backup carriers for the long lanes.
+  
 - The Linehaul Planner should move the cutoffs earlier on the West Coast, Phoenix, and Philadelphia. Consolidate loads into scheduled departures. Also, prepare alternative routes for unexpected weather issues.
+
 - The Dock and Sort Supervisor should stagger dock appointments, add sort shift schedules on peak days, and conduct accuracy check before loading.
+
 - The Operations Planner should build a peak-season plan for the Q4 of every year. Forecast volume from August, create a schedule labor and overtime, and pre-book carrier capacity as early.
+
 - The Maintenance Coordinator should require freight carriers to show preventive maintenance, and do trailer and tire inspection at the gate.
+
 - The Customer Service Lead must send delay notices for weather and peak season, and verify parcel delivery addresses and contact details at booking.
 
   
