@@ -1,10 +1,64 @@
+// 1. Valid Completed Deliveries
+Delivered Valid =
+CALCULATE (
+    COUNTROWS ( clean_memphis_hub_shipment ),
+    clean_memphis_hub_shipment[status] = "Delivered",
+    NOT ISBLANK ( clean_memphis_hub_shipment[cln_delay_days] )
+)
 
-Late Rate = DIVIDE([Late Count], [Delivered Valid])
+// 2. Late Shipment Count
+Late Count =
+CALCULATE (
+    COUNTROWS ( clean_memphis_hub_shipment ),
+    clean_memphis_hub_shipment[status] = "Delivered",
+    clean_memphis_hub_shipment[delay_days] > 0
+)
 
+// 3. Late Rate (% of Valid Deliveries Arriving Late)
+Late Rate =
+DIVIDE ( [Late Count], [Delivered Valid] )
 
+// 4. Average Delay Days (Late Shipments Only)
+Avg Delay Days (Late) =
+CALCULATE (
+    AVERAGE ( clean_memphis_hub_shipment[cln_delay_days] ),
+    clean_memphis_hub_shipment[cln_delay_days] > 0
+)
 
+// 5. Late Share by Delay Reason
+Late Share by Reason =
+DIVIDE (
+    [Late Count],
+    CALCULATE (
+        [Late Count],
+        ALLSELECTED ( clean_memphis_hub_shipment[delay_reason] )
+    )
+)
 
+// 6. Bubble Size
+Bubble Size = 
+IF(
+    SELECTEDVALUE(city_destinations[location_type]) = "Origin hub",
+    150,
+    [Late Count]
+)
 
+// 7. Bubble Color 
+Bubble Color = 
+VAR isHub = SELECTEDVALUE(city_destinations[location_type]) = "Origin hub"
+VAR r = [Late Rate]
+RETURN
+SWITCH(
+    TRUE(),
+    isHub, "#111827",
+    r >= 0.35, "#4C1D95",
+    r >= 0.30, "#6D28D9",
+    r >= 0.25, "#A78BFA",
+    "#DDD6FE"
+)
 
+// 8. Avg. Distance
+Avg Distance = 
+AVERAGE(clean_memphis_hub_shipment[cln_distance_miles])
 
 
