@@ -1,0 +1,60 @@
+-- CREATING SCHEMA FOR MEMPHIS HUB 
+
+CREATE DATABASE IF NOT EXISTS memphis_hub
+;
+USE memphis_hub
+;
+
+-- CREATING TABLE TO LOAD RAW DATA
+DROP TABLE IF EXISTS shipments_raw
+;
+CREATE TABLE shipments_raw
+(
+    shipment_id VARCHAR(100),
+    carrier_name VARCHAR(100),
+    shipment_type VARCHAR(100),
+    origin_hub VARCHAR(100),
+    destination_city VARCHAR(100),
+    distance_miles VARCHAR(100),
+    ship_date VARCHAR(100),
+    expected_delivery VARCHAR(100),
+    actual_delivery VARCHAR(100),
+    status VARCHAR(100),
+    freight_cost VARCHAR(100),
+    weight_lbs VARCHAR(100),
+    delay_reason VARCHAR(100)
+)
+CHARACTER SET utf8mb4
+;
+
+-- CHECKING FOR ERRORS BEFORE LOADING THE RAW DATA
+SHOW TRIGGERS FROM memphis_hub
+;
+SELECT DATABASE()
+;
+
+-- SETTING UP THE DATABASE TO ENSURE THE DATA WILL BE FETCHED
+SET GLOBAL local_infile = 1
+;
+
+-- FETCHING THE RAW DATA FILE FROM LOCAL COMPUTER DRIVE
+LOAD DATA LOCAL INFILE 'D:/DOCUMENTS/PATH TO DATA ANALYST/PORTFOLIO PROJECTS/Memphis Hub/memphis_hub_shipments_2025.csv'
+INTO TABLE shipments_raw
+CHARACTER SET utf8mb4
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+LINES TERMINATED BY '\r\n'
+IGNORE 1 LINES
+;
+
+
+-- CHECKING THE LOADED DATA AND NUMBER OF ROWS LOADED
+SELECT *
+FROM shipments_raw
+;
+
+SELECT COUNT(*)
+FROM shipments_raw
+;
+
+
+
